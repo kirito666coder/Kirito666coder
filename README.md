@@ -1669,7 +1669,7 @@ and enjoy the process — on my own terms.
     <tr align="center">
       <th style="border: 1px solid">Git Advanced</th>
       <th style="border: 1px solid">reactjs</th>
-      <th style="border: 1px solid"></th>
+      <th style="border: 1px solid">introduction to responseible ai</th>
       <th style="border: 1px solid"></th>
     </tr>
     <tr>
@@ -1679,11 +1679,11 @@ and enjoy the process — on my own terms.
         <td style="border: 1px solid">
           <img src="./assets/images/simplilearn-img/react-components.jpg" width="200">
       </td>
+      <td style="border: 1px solid">
+     <img src="./assets/images/simplilearn-img/introduction to responseible ai.jpg" width="200">
+      </td>
         <td style="border: 1px solid">
           <img src="" width="200">
-      </td>
-      <td style="border: 1px solid">
-       <img src="" width="200">
       </td>
     </tr>
             <tr>
@@ -1698,6 +1698,9 @@ and enjoy the process — on my own terms.
         </a>
       </td>
       <td style="border: 1px solid; padding: 10px;">
+         <a href="https://simpli-web.app.link/e/pX04UVg4h9b" target="_blank">
+          Verify Certificate
+        </a>
       </td>
       <td style="border: 1px solid; padding: 10px;">
       </td>
