@@ -108,8 +108,8 @@
 
  <br/>
 
-<details open>
-<summary align="center"><b> Languages-Frameworks-Tools </b></summary>
+<details>
+<summary align="center"><b> Languages-Frameworks-Tools Hell </b></summary>
 
 <div align="center">
 
@@ -986,56 +986,9 @@ MERN Music Hub</th>
 <hr/>
 <br/>
 
-<details>
- <summary align="center"><b>About Me</b></summary>
 
- <div align="center">
-    <img src="https://media1.tenor.com/m/4dOoXZLNkNwAAAAC/douma-kny.gif" width="200" />
- </div>
 
-<table align="center">
-<tr>
 
-<h2 align="center">KIRITO</h2>
-
-<p align="center">
-Self-Taught Developer • Building for Fun
-</p>
-
----
-
-I'm a self-taught developer with no computer science background.  
-I didn’t study CS in school or college — I started coding after dropping out of college.
-
-Everything I know comes from building, experimenting, and learning on my own.
-
----
-
-Most people get into programming for jobs, money, or career growth.  
-**That’s not why I’m here.**
-
-I code because I enjoy it.  
-It’s not a backup plan — **it’s something I choose.**
-
----
-
-I build projects to:
-
-- learn
-- experiment
-- push my limits
-
-They’re not meant to follow traditional paths or expectations — and I’m fine with that.
-
----
-
-**This isn’t about proving anything to anyone.**
-
-I’m here to build what I like, improve every day,  
-and enjoy the process — on my own terms.
-
-</tr>
-</table>
 
 <details>
  <summary align="center"><b>(Skip) certificates </b></summary>
@@ -1790,11 +1743,4 @@ and enjoy the process — on my own terms.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=blur&height=200&color=gradient&text=Thanks%20for%20scrolling%20this%20far%20&section=footer&fontAlignY=71&fontSize=40&fontColor=#fff&textBg=false&animation=twinkling&reversal=false"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kirito666coder/kirito666coder/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kirito666coder/kirito666coder/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/kirito666coder/kirito666coder/output/pacman-contribution-graph.svg">
-</picture>
-
-</details>
 <hr/>
