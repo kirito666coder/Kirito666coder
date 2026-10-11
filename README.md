@@ -107,6 +107,20 @@
 </div>
 
  <br/>
+<details>
+<summary align="center"><b>about me</b></summary>
+
+Don't expect a computer science degree here. I don't have one, neither from school nor college. I'm self-taught and have learned programming by figuring things out myself, experimenting, making mistakes, and building projects.
+
+I got into programming because I genuinely enjoy it. I like exploring new technologies, trying different ideas, and building things just for the fun of it.
+
+But programming isn't the only thing I'm interested in. There are plenty of subjects I'd love to explore in the future. **Rocket science is definitely on that list.** 
+
+I'm just curious about how things work, and there's always something new I want to learn.
+</details>
+
+<hr/>
+<br/>
 
 <details>
 <summary align="center"><b> Languages-Frameworks-Tools Hell </b></summary>
