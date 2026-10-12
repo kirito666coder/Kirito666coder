@@ -159,7 +159,7 @@ I'm just curious about how things work, and there's always something new I want 
   <br>
   
   <h3>Backend Frameworks</h3>
-  <img src="https://skill-icons-snowy.vercel.app/api/icons?i=express&perline=15&t=dark" />
+  <img src="https://skill-icons-snowy.vercel.app/api/icons?i=express,nestjs&perline=15&t=dark" />
   <br>
 
   <h3>Backend Libraries</h3>
@@ -434,6 +434,11 @@ I'm just curious about how things work, and there's always something new I want 
       <b>Express</b><br/>
       Used in MERN projects
     </td>
+    <td align="center">
+  <img src="https://skill-icons-snowy.vercel.app/api/icons?i=nestjs&t=dark" width="50" /><br/>
+  <b>NestJS</b><br/>
+  Building scalable backend applications
+</td>
   </tr>
   <!-- Backend Libraries Section -->
   <tr>
