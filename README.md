@@ -163,7 +163,7 @@ I'm just curious about how things work, and there's always something new I want 
   <br>
 
   <h3>Backend Libraries</h3>
- <img src="https://skill-icons-snowy.vercel.app/api/icons?i=zod,passportjs,jwt,OAuth,authjs,soketio&perline=15&t=dark" />
+ <img src="https://skill-icons-snowy.vercel.app/api/icons?i=zod,passportjs,jwt,OAuth,authjs,drizzle,soketio&perline=15&t=dark" />
   <br>
 
   <h3>Databases</h3>
@@ -472,6 +472,11 @@ I'm just curious about how things work, and there's always something new I want 
     </td>
   </tr>
   <tr>
+  <td align="center">
+  <img src="https://skill-icons-snowy.vercel.app/api/icons?i=drizzle&t=dark" width="50" /><br/>
+  <b>Drizzle ORM</b><br/>
+  Type-safe database queries
+</td>
     <td align="center">
       <img src="https://skill-icons-snowy.vercel.app/api/icons?i=soketio&t=dark" width="50" /><br/>
       <b>Socket.IO</b><br/>
