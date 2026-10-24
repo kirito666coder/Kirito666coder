@@ -140,7 +140,7 @@ I'm just curious about how things work, and there's always something new I want 
  <br>
 
   <h3>AI Tools</h3>
-      <img src="https://skill-icons-snowy.vercel.app/api/icons?i=chatgpt,claude,gemini,pieces&perline=15&t=dark" />
+      <img src="https://skill-icons-snowy.vercel.app/api/icons?i=chatgpt,claude,gemini,pieces,codex&perline=15&t=dark" />
   <br>
 
   <h3>Programming Languages</h3>
