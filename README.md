@@ -290,6 +290,11 @@ I'm just curious about how things work, and there's always something new I want 
       <b>Pieces</b><br/>
       AI-powered dev assistant
     </td>
+    <td align="center">
+  <img src="https://skill-icons-snowy.vercel.app/api/icons?i=codex&t=dark" width="50" /><br/>
+  <b>Codex</b><br/>
+  AI coding agent
+</td>
   </tr>
   <!-- Programming Languages Section -->
   <tr>
