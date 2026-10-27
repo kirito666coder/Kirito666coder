@@ -296,6 +296,13 @@ I'm just curious about how things work, and there's always something new I want 
   AI coding agent
 </td>
   </tr>
+  <tr>
+  <td align="center">
+  <img src="https://skill-icons-snowy.vercel.app/api/icons?i=claudecode&t=dark" width="50" /><br/>
+  <b>Claude Code</b><br/>
+  AI-powered coding agent
+</td>
+  </tr>
   <!-- Programming Languages Section -->
   <tr>
     <th colspan="5" style="text-align: center; font-size: 20px; padding: 10px;">Programming Languages</th>
