@@ -1429,6 +1429,38 @@ MERN Music Hub</th>
         </a>
       </td>
     </tr>
+     <tr align="center">
+      <th style="border: 1px solid">SQL</th>
+      <th style="border: 1px solid"></th>
+      <th style="border: 1px solid"></th>
+      <th style="border: 1px solid"></th>
+    </tr>
+    <tr>
+        <td style="border: 1px solid">
+          <img src="./assets/images/one-road-map/SQL.jpg" width="200">
+        <td style="border: 1px solid">
+        <td style="border: 1px solid">
+        <td style="border: 1px solid">
+      </td>
+    </tr><tr>
+      <td style="border: 1px solid; padding: 10px;">
+        <a href="https://www.oneroadmap.io/skills/sql/certificate/CERT-27AA0069" target="_blank">
+          Verify Certificate
+        </a>
+      </td>
+      <td style="border: 1px solid; padding: 10px;">
+        <a href="" target="_blank">
+        </a>
+      </td>
+      <td style="border: 1px solid; padding: 10px;">
+        <a href="" target="_blank">
+        </a>
+      </td>
+      <td style="border: 1px solid; padding: 10px;">
+        <a href="" target="_blank">
+        </a>
+      </td>
+    </tr>
 
   </tbody>
 
