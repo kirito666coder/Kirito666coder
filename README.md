@@ -1431,15 +1431,19 @@ MERN Music Hub</th>
     </tr>
      <tr align="center">
       <th style="border: 1px solid">SQL</th>
-      <th style="border: 1px solid"></th>
+      <th style="border: 1px solid">Linux-fundamentals</th>
       <th style="border: 1px solid"></th>
       <th style="border: 1px solid"></th>
     </tr>
     <tr>
         <td style="border: 1px solid">
           <img src="./assets/images/one-road-map/SQL.jpg" width="200">
+      </td>
         <td style="border: 1px solid">
+         <img src="./assets/images/one-road-map/Linux-Shell-Fundamentals.jpg" width="200">
+      </td>
         <td style="border: 1px solid">
+      </td>
         <td style="border: 1px solid">
       </td>
     </tr><tr>
@@ -1449,7 +1453,8 @@ MERN Music Hub</th>
         </a>
       </td>
       <td style="border: 1px solid; padding: 10px;">
-        <a href="" target="_blank">
+        <a href="https://www.oneroadmap.io/skills/linux/certificate/CERT-A31D4117" target="_blank">
+          Verify Certificate
         </a>
       </td>
       <td style="border: 1px solid; padding: 10px;">
