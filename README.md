@@ -1432,7 +1432,7 @@ MERN Music Hub</th>
      <tr align="center">
       <th style="border: 1px solid">SQL</th>
       <th style="border: 1px solid">Linux-fundamentals</th>
-      <th style="border: 1px solid"></th>
+      <th style="border: 1px solid">Docker-Kubernetes</th>
       <th style="border: 1px solid"></th>
     </tr>
     <tr>
@@ -1443,6 +1443,7 @@ MERN Music Hub</th>
          <img src="./assets/images/one-road-map/Linux-Shell-Fundamentals.jpg" width="200">
       </td>
         <td style="border: 1px solid">
+        <img src="./assets/images/one-road-map/Containers-Orchestration-Docker-Kubernetes.jpg" width="200">
       </td>
         <td style="border: 1px solid">
       </td>
@@ -1458,7 +1459,8 @@ MERN Music Hub</th>
         </a>
       </td>
       <td style="border: 1px solid; padding: 10px;">
-        <a href="" target="_blank">
+        <a href="https://www.oneroadmap.io/skills/docker-kubernetes/certificate/CERT-BF72EB40" target="_blank">
+          Verify Certificate
         </a>
       </td>
       <td style="border: 1px solid; padding: 10px;">
